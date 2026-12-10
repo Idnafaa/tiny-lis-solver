@@ -1,8 +1,8 @@
-import bisect,glob
-f=glob.glob('/in*/*')[0]
-w=open('/out'+f[3:-2]+'out','w')
-for s in[*open(f)][2::2]:
- d=[]
- for x in map(int,s.split()):
-  i=bisect.bisect(d,x);d[i:i+1]=x+1,
- print(len(d),file=w)
+import glob,bisect
+p=glob.glob('/in*/*')[0]
+o=open('/out'+p[3:-2]+'out','w')
+for r in[*open(p)][2::2]:
+ t=[]
+ for v in map(int,r.split()):
+  j=bisect.bisect(t,v);t[j:j+1]=v+1,
+ print(len(t),file=o)
